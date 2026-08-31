@@ -1,3 +1,5 @@
+
+
 # 🧠 Obsidian Minimal Workflow
 
 > 一个简洁、高效的个人知识管理系统，集成 Claude Code 智能化功能
@@ -56,6 +58,7 @@ chmod +x scripts/setup.sh
 2. **复制文件结构**
    ```bash
    cp -r vault-template/* ./
+   cp -r vault-template/.obsidian ./
    cp -r .claude ./
    cp -r docs ./
    cp -r scripts ./
